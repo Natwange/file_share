@@ -49,6 +49,7 @@ for i in range(0, 100):
     a_copy = a.copy()  # Create a fresh copy of the base array
     a1 = boxes_rectangle(a_copy)
     many_lists.append(a1)
-
+# Make another function for square, and visualize same way
 # Visualize 5 samples from the dataset
 plot_samples(many_lists, list_number=5)
+
