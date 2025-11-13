@@ -32,4 +32,5 @@ Your folder structure should look like this:
 path = "D:/Projects/Dataset/train"
 
 Example tomato disease dataset: https://www.kaggle.com/datasets/mamtag/tomato-village?resource=download 
+Code test for the above dataset: tomatoDiseaseV1.py
 
